@@ -1,5 +1,5 @@
 # A/B Test Analysis | python + Tableau
-##Step 1. Evaluating Statistical Significance:
+## Step 1. Evaluating Statistical Significance:
 
 For this project, I analyzed an [A/B test dataset](https://drive.google.com/file/d/18Saud53UNkA4wRYjHjrKnSgjWL84wplI/view?usp=sharing) from an e-commerce website (the SQL code used for data extraction is included at the end of the notebook).
 
@@ -21,7 +21,8 @@ The results were exported to a [CSV file](https://drive.google.com/file/d/1hjge6
 `test_number`, `numerator_event`, `denominator_event`, `conversion_rate_a/b`, `denominator/numinator_count_a/b`, `metric_change_%`, `z_stat`, `p_value`, `significant`, `dimension`, and `dimension_value`.
 
 
-##Step 2: Building the Tableau Dashboard
+## Step 2: Building the Tableau Dashboard
+
 The [Tableau dashboard](https://public.tableau.com/views/ABtest_17707318835510/ABtest?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) allows:
 
 1. Visually verify whether data are distributed uniformly between the control and test groups.
